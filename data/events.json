@@ -1883,6 +1883,34 @@
    "attachments": [],
    "link": "",
    "updatedAt": "2026-11-23"
+  },
+  {
+   "id": "E043",
+   "title": "高盛大中华科技与AI论坛（GS Greater China Tech AI Forum 2027）",
+   "organizer": "高盛",
+   "type": "会议",
+   "industry": "TMT",
+   "stars": 2,
+   "start": "2027-01-12",
+   "end": "2027-01-15",
+   "month": "",
+   "dateNote": "",
+   "location": "中国香港（高盛香港办公室）",
+   "theme": "大中华区科技与 AI 产业链：半导体、消费电子、智驾",
+   "companies": "影石Insta360（688775 CH）、京东方（000725 CH）、华润微（688396 CH）、亿航智能（EH US）、鼎龙股份（300054 CH）、蓝思科技（300433 CH）、领益智造（002600 CH）、美图公司（1357 HK）、珂玛科技（301611 CH）、文远知行（WRD US / 0800 HK）、沪电股份（002463 CH）、瑞声科技（2018 HK，待定）、中微公司（688012 CH，待定）、佰维存储（688525 CH，待定）、三环集团（300408 CH，待定）、剑桥科技（603083 CH，待定）、元戎启行 DeepRoute.ai（待定）、华工科技（000988 CH，待定）、华勤技术（603296 CH，待定）、德赛西威（002920 CH，待定）、天数智芯（9903 HK，待定）、英诺赛科（2577 HK，待定）、联想集团（0992 HK，待定）、源杰科技（688498 CH，待定）",
+   "route": "",
+   "notice": "一对一 / 小组会 12/4（周五）截止报名；12/22（周二）高盛发初步会议安排，1/5（周二）最终确认；公司名单截至 11/23，11 家已确认、13 家待定",
+   "status": "open",
+   "deadline": "2026-12-04",
+   "quota": null,
+   "attachments": [
+    {
+     "name": "参会公司名单（11/23）",
+     "path": "files/E043/高盛大中华科技与AI论坛-参会公司名单.pdf"
+    }
+   ],
+   "link": "https://clientevents.gs.com/Registration/EventAccess?id=24853",
+   "updatedAt": "2026-11-23"
   }
  ]
 }
