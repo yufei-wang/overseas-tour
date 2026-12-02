@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-23",
+ "updatedAt": "2026-12-02",
  "events": [
   {
    "id": "P-2024-VN",
@@ -1878,11 +1878,11 @@
    "route": "",
    "notice": "会议语言为中文；随行分析师：陈竹（中信证券医疗健康产业首席）、赵智捷（中信国际医疗健康产业首席）、任杰；仅罗氏、莫德纳、西门子医疗已确认，其余场次仍在确认中，后续日程仍有调整；交流主要在中信证券旧金山办公室，莫德纳早餐会在旧金山马克霍普金斯洲际酒店；与 E041 JPM 年会同城同期，JPM 候补未获批仍可参加本场；赴美需有效美签，现在预约面签已赶不上 1 月行程；1 月中旬旧金山酒店紧张且价格高，确定成行后尽早订房",
    "status": "open",
-   "deadline": "2026-12-04",
+   "deadline": "2026-12-11",
    "quota": null,
    "attachments": [],
    "link": "",
-   "updatedAt": "2026-11-23"
+   "updatedAt": "2026-12-02"
   },
   {
    "id": "E043",
@@ -1911,6 +1911,34 @@
    ],
    "link": "https://clientevents.gs.com/Registration/EventAccess?id=24853",
    "updatedAt": "2026-11-23"
+  },
+  {
+   "id": "E044",
+   "title": "2027 JPM全球医药产业前沿调研（美国医药行业调研）",
+   "organizer": "国泰海通",
+   "type": "调研",
+   "industry": "医药",
+   "stars": 3,
+   "start": "2027-01-10",
+   "end": "2027-01-14",
+   "month": "",
+   "dateNote": "",
+   "location": "美国 · 旧金山",
+   "theme": "JPM 周全球药企、美国医药政策与资本交流",
+   "companies": "罗氏 Roche、诺华 Novartis、Nuvectis Pharma、百时美施贵宝 BMS、Avere Therapeutics、Summit Therapeutics（待定）、Twist Bioscience（待定）、莫德纳 Moderna（待定）、葛兰素史克 GSK、BioNTech（待定）、赛诺菲 Sanofi；嘉宾：FDA 首席法律顾问 Sean Keveney、前 CMS 创新中心主任 Adam Boehler（Rubicon Founders 创始管理合伙人）、北美医药咨询公司创始人、辉瑞肿瘤负责人、AI 制药公司创始人（待定）；拟邀投资机构：BlackRock、OrbiMed、BAM、AB（待定）",
+   "route": "1/10 晚：中美两地投资人晚餐交流\n1/11 罗氏、诺华（JPM 正会报告）、Nuvectis、医药咨询专家\n1/12 BMS、Avere、FDA 炉边访谈、Summit、前 CMS 主任炉边访谈\n1/13 Twist、Moderna、GSK、BioNTech、AI 制药创始人\n1/14 辉瑞肿瘤负责人、赛诺菲",
+   "notice": "需联系对口销售或医药研究团队报名；联合主办：国泰海通、海通国际；带队：余文心（国泰海通研究所副所长、医药首席）、孟科含（海通国际医药首席）、余克清（国泰海通医药联席首席）；议程和嘉宾以最终确认为准，部分场次仍是 TBD",
+   "status": "open",
+   "deadline": "2026-12-11",
+   "quota": null,
+   "attachments": [
+    {
+     "name": "行程图",
+     "path": "files/E044/国泰海通-2027JPM美国医药调研-行程.png"
+    }
+   ],
+   "link": "",
+   "updatedAt": "2026-12-02"
   }
  ]
 }
